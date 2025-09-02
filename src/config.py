@@ -2,7 +2,7 @@ import os
 import google.generativeai as genai
 
 # Load Gemini API key
-API_KEY = "AIzaSyABXH_yOj2ejLfBqzRqzcXvsJarbell5xE"
+API_KEY = "gemini_api_key" 
 genai.configure(api_key=API_KEY)
 
 # Models
